@@ -15,13 +15,22 @@ Adjust spline as desired.
 
 ![pic 2](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_02.jpg)
 
-Add intersection at the end
+Add intersection at the end:
  With the road still selected. Go to "End Mesh" section of the "Details" panel.
- Click on the "Add End Mesh?"checkbox. 
- Here, you can also change intersection mesh to a different one.
+ Click on the "Add End Mesh?"checkbox. Here, you can also change intersection mesh to a different one.
+
+![pic 2a](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_02a.jpg)
+
+![pic 3](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_03.jpg)
+
 Add  connected roads to the intersection
  Navigate to the "Default" section and click once on the "Add Children at End Mesh" button.
+
+![pic 4](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04.jpg)
+
  Update viewport if the change is not visible. Now we have two new road segments attached to the firs one.
+
+![pic 4a](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04a.jpg)
 
 Repeat as necessary
  You can adjust them now as  needed.
