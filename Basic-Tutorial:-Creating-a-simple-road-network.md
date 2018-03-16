@@ -43,6 +43,7 @@ Set mesh and all the properties and tick "Opt Enabled" checkbox
 
 ![pic 5](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_05.jpg)
 
+
 Select road spline hit Ctrl+shift+a
 Select align to surface
 It will adjust height of spline points above landscape so that the road mesh appears to be lying on top.
