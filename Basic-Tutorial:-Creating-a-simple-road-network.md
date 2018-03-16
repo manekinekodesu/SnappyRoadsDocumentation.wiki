@@ -5,7 +5,7 @@ In this tutorial you will learn:
 1.
 2.
 3.
-![pic 1](./images/st_01.jpg)
+![pic 1]((images/st_01.jpg))
 Navigate to the Content/SnappyRoad/Blueprints folder.
 Drag and Drop SnappyRoad blueprint from the folder to your scene.
 
