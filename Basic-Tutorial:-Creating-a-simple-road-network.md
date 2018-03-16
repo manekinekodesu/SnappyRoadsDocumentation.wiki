@@ -20,7 +20,6 @@ Add intersection at the end:
  Click on the "Add End Mesh?"checkbox. Here, you can also change intersection mesh to a different one.
 
 ![pic 2a](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_02a.jpg)
-
 ![pic 3](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_03.jpg)
 
 Add  connected roads to the intersection
@@ -42,13 +41,7 @@ Lets add street lights to our road. Navigate to the "Optional" section and add a
 Set mesh and all the properties and tick "Opt Enabled" checkbox
 
 ![pic 5](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_05.jpg)
-
-
-Select road spline hit Ctrl+shift+a
-Select align to surface
-It will adjust height of spline points above landscape so that the road mesh appears to be lying on top.
-
-For the pavements to be flush with landscape we need do set offset to -23 units and click "Align to Surface" checkbox
+![pic 5b](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_05b.jpg)
 
 To duplicate road segment hit Ctrl+w
 Press "Detach" button to free any attached spline points
@@ -56,7 +49,16 @@ Press "Detach" button to free any attached spline points
 ![pic 4c](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04c.jpg)
 
 Move duplicated road to new position
-Press "Snap" to reattach roads
+Press "Snap" to reattach small road segments if needed
+
+![pic 6a](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_06a.jpg)
+![pic 6](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_06.jpg)
+
+
+Select road spline hit Ctrl+shift+a
+Select align to surface
+It will adjust height of spline points above landscape so that the road mesh appears to be lying on top.
+For the pavements to be flush with landscape we need do set offset to -23 units and click "Align to Surface" checkbox
 
 To paint landscape layer select road actor and hit Ctrl+e
 Navigate to macros section open macro fill array with your layer info objects
