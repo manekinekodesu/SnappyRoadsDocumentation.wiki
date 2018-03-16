@@ -5,12 +5,19 @@ In this tutorial you will learn:
 1.
 2.
 3.
-
-Drag SnappyRoad blueprint from Content/SnappyRoad/Blueprints to scene.
+Navigate to the Content/SnappyRoad/Blueprints folder.
+Drag and Drop SnappyRoad blueprint from the folder to your scene.
 Adjust spline as desired.
 Add intersection at the end
+ With the road still selected. Go to "End Mesh" section of the "Details" panel.
+ Click on the "Add End Mesh?"checkbox. 
+ Here, you can also change intersection mesh to a different one.
 Add  connected roads to the intersection
+ Navigate to the "Default" section and click once on the "Add Children at End Mesh" button.
+ Update viewport if the change is not visible. Now we have two new road segments attached to the firs one.
+
 Repeat as necessary
+ You can adjust them now as  needed.
 
 Select road spline hit Ctrl+shift+a
 Select align to surface
@@ -34,3 +41,4 @@ To attach road to intersection align them roughly and select "snap" checkbox
 Tips:
 After spline editing, if you wish to align actor origin to the start of the spline, push "Reset origin" button
 After intersection has been moved, to update connected roads, hit Ctrl+shift+a and select update checkbox.
+You can access the spline inside road from other actors, for path following. Example blueprint is included in demo level.
