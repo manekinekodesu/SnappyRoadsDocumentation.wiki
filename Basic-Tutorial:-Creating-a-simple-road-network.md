@@ -5,8 +5,10 @@ In this tutorial you will learn:
 1.
 2.
 3.
+
 Navigate to the Content/SnappyRoad/Blueprints folder.
 Drag and Drop SnappyRoad blueprint from the folder to your scene.
+
 Adjust spline as desired.
 Add intersection at the end
  With the road still selected. Go to "End Mesh" section of the "Details" panel.
