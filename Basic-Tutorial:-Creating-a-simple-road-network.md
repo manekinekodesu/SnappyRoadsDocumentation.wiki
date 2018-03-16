@@ -1,13 +1,15 @@
-In this tutorial you will learn:
+### In this tutorial you will learn:
 1. How to ...
 1. How to ...
 
 1.
 2.
 3.
-![pic 1]((images/st_01.jpg))
+
 Navigate to the Content/SnappyRoad/Blueprints folder.
 Drag and Drop SnappyRoad blueprint from the folder to your scene.
+
+![pic 1](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_01.jpg)
 
 Adjust spline as desired.
 Add intersection at the end
