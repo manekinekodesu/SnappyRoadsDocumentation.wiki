@@ -21,6 +21,7 @@ Repeat as necessary
 
 Select road spline hit Ctrl+shift+a
 Select align to surface
+For the pavements to be flush with landscape
 
 To duplicate road segment hit Ctrl+w
 Press "Detach" button to free any attached spline points
