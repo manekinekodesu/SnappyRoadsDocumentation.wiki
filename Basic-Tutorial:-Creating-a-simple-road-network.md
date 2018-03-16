@@ -12,6 +12,9 @@ Drag and Drop SnappyRoad blueprint from the folder to your scene.
 ![pic 1](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_01.jpg)
 
 Adjust spline as desired.
+
+![pic 2](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_02.jpg)
+
 Add intersection at the end
  With the road still selected. Go to "End Mesh" section of the "Details" panel.
  Click on the "Add End Mesh?"checkbox. 
@@ -25,7 +28,9 @@ Repeat as necessary
 
 Select road spline hit Ctrl+shift+a
 Select align to surface
-For the pavements to be flush with landscape
+It will adjust height of spline points above landscape so that the road mesh appears to be lying on top.
+
+For the pavements to be flush with landscape we need do set offset to -23 units and click "Align to Surface" checkbox
 
 To duplicate road segment hit Ctrl+w
 Press "Detach" button to free any attached spline points
