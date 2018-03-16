@@ -35,6 +35,14 @@ Add  connected roads to the intersection
 Repeat as necessary
  You can adjust them now as  needed.
 
+Lets add street lights to our road. Navigate to the "Optional" section and add array item. 
+
+![pic 5a](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_05a.jpg)
+
+Set mesh and all the properties and tick "Opt Enabled" checkbox
+
+![pic 5](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_05.jpg)
+
 Select road spline hit Ctrl+shift+a
 Select align to surface
 It will adjust height of spline points above landscape so that the road mesh appears to be lying on top.
@@ -43,6 +51,9 @@ For the pavements to be flush with landscape we need do set offset to -23 units 
 
 To duplicate road segment hit Ctrl+w
 Press "Detach" button to free any attached spline points
+
+![pic 4c](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04c.jpg)
+
 Move duplicated road to new position
 Press "Snap" to reattach roads
 
@@ -53,7 +64,6 @@ compile blueprint
 Select landscape object
 Select layer id and press "Apply landscape"
 
-To add optional objects, navigate to the optional section and add array item, set mesh and all the properties and select checkbox
 
 To attach road to intersection align them roughly and select "snap" checkbox
 
