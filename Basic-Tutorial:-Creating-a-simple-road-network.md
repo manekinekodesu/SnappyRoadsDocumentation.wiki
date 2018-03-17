@@ -24,17 +24,13 @@ Add intersection at the end:
 ![pic 3](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_03.jpg)
 
 ### Add  Connected Roads
-Add  connected roads to the intersection
-Navigate to the "Default" section and click once on the "Add Children at End Mesh" button.
+To add new roads to the intersection, navigate to the "Default" group and click once on the "Add Children at End Mesh" button.
 
 ![pic 4](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04.jpg)
 
- Update viewport if the change is not visible. Now we have two new road segments attached to the firs one.
+Update viewport if the change is not visible. Now we have two new road segments attached to the firs one.
 
 ![pic 4a](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04a.jpg)
-
-Repeat as necessary
- You can adjust them now as  needed.
 
 ### Add Optional Elements
 Lets add street lights to our road. Navigate to the "Optional" section and add array item. 
@@ -46,6 +42,7 @@ Set mesh and all the properties and tick "Opt Enabled" checkbox
 ![pic 5](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_05.jpg)
 ![pic 5b](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_05b.jpg)
 
+### Duplication
 To duplicate road segment hit Ctrl+w
 Press "Detach" button to free any attached spline points
 
@@ -59,9 +56,13 @@ Press "Snap" to reattach small road segments if needed
 
 ### Snapping
 Roughly adjust spline points so the they appear to be near desired intersection sockets:
+
 ![pic 11](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_11.jpg)
+
 Click on the "Snap" checkbox. The road now snaps into place:
+
 ![pic 12](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_12.jpg)
+
 ### Align To Surface
 This function adjusts height of spline points above landscape so that the road mesh appears to be lying on top.
 Select any road spline and hit Ctrl+shift+a
@@ -76,17 +77,23 @@ With all road actors still selected, press "Apply Landscape Spline" button:
 ![pic 4b](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04b.jpg)
 ![pic 8](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_08.jpg)
 
-To paint landscape layer select road actor and hit Ctrl+e
-Navigate to macros section open macro fill array with your layer info objects
-compile blueprint
+## Set Landscape Paint Layer
+To assign landscape paint layers, select road actor and hit Ctrl+e
+Navigate to macros section open "SetLandscapeLayerInfo" macro and fill array with your layer info objects, recompile blueprint:
 
-Select landscape object
-Select layer id and press "Apply landscape"
+![pic 13](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_13.jpg)
 
+After that, to paint landscape with spline, you only need to set "Paint Layer ID" in the Landscape group:
 
-To attach road to intersection align them roughly and select "snap" checkbox
+![pic 10a](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_10a.jpg)
 
-Tips:
-After spline editing, if you wish to align actor origin to the start of the spline, push "Reset origin" button
-After intersection has been moved, to update connected roads, hit Ctrl+shift+a and select update checkbox.
-You can access the spline inside road from other actors, for path following. Example blueprint is included in demo level.
+## Tips:
+* After spline editing, if you wish to align actor origin to the start of the spline, push "Reset origin" button:
+
+![pic 4d](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04d.jpg)
+
+* After intersection has been moved, to update connected roads, hit Ctrl+shift+a and select update checkbox:
+
+![pic 4f](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04f.jpg)
+
+* You can access the spline inside road from other actors, for path following. Example blueprint is included in demo level.
