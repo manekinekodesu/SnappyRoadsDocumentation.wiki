@@ -1,4 +1,4 @@
-### In this tutorial you will learn:
+## In this tutorial you will learn:
 1. How to ...
 1. How to ...
 
@@ -6,6 +6,7 @@
 2.
 3.
 
+### Create New Road
 Navigate to the Content/SnappyRoad/Blueprints folder.
 Drag and Drop SnappyRoad blueprint from the folder to your scene.
 
@@ -22,8 +23,9 @@ Add intersection at the end:
 ![pic 2a](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_02a.jpg)
 ![pic 3](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_03.jpg)
 
+### Add  Connected Roads
 Add  connected roads to the intersection
- Navigate to the "Default" section and click once on the "Add Children at End Mesh" button.
+Navigate to the "Default" section and click once on the "Add Children at End Mesh" button.
 
 ![pic 4](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04.jpg)
 
@@ -34,6 +36,7 @@ Add  connected roads to the intersection
 Repeat as necessary
  You can adjust them now as  needed.
 
+### Add Optional Elements
 Lets add street lights to our road. Navigate to the "Optional" section and add array item. 
 
 ![pic 5a](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_05a.jpg)
@@ -54,11 +57,24 @@ Press "Snap" to reattach small road segments if needed
 ![pic 6a](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_06a.jpg)
 ![pic 6](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_06.jpg)
 
-
-Select road spline hit Ctrl+shift+a
-Select align to surface
-It will adjust height of spline points above landscape so that the road mesh appears to be lying on top.
+### Snapping
+Roughly adjust spline points so the they appear to be near desired intersection sockets:
+![pic 11](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_11.jpg)
+Click on the "Snap" checkbox. The road now snaps into place:
+![pic 12](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_12.jpg)
+### Align To Surface
+This function adjusts height of spline points above landscape so that the road mesh appears to be lying on top.
+Select any road spline and hit Ctrl+shift+a
 For the pavements to be flush with landscape we need do set offset to -23 units and click "Align to Surface" checkbox
+
+![pic 10](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_10.jpg)
+![pic 7](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_07.jpg)
+
+Now we need to modify landscape so the road is visible again.
+With all road actors still selected, press "Apply Landscape Spline" button:
+
+![pic 4b](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04b.jpg)
+![pic 8](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_08.jpg)
 
 To paint landscape layer select road actor and hit Ctrl+e
 Navigate to macros section open macro fill array with your layer info objects
