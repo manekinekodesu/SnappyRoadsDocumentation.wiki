@@ -77,7 +77,12 @@ With all road actors still selected, press "Apply Landscape Spline" button:
 ![pic 4b](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04b.jpg)
 ![pic 8](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_08.jpg)
 
-## Set Landscape Paint Layer
+### Final Tweaks
+A few more clicks and here is what I came out with:
+
+![pic 10b](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_10b.jpg)
+
+### Note On How To Set Landscape Paint Layers (Once per level)
 To assign landscape paint layers, select road actor and hit Ctrl+e
 Navigate to macros section open "SetLandscapeLayerInfo" macro and fill array with your layer info objects, recompile blueprint:
 
@@ -88,7 +93,7 @@ After that, to paint landscape with spline, you only need to set "Paint Layer ID
 ![pic 10a](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_10a.jpg)
 
 ## Tips:
-* After spline editing, if you wish to align actor origin to the start of the spline, push "Reset origin" button:
+* After spline editing, if you wish to align actor origin to the start of the spline, push "Reset origin" button & click "Update Needed!" checkbox (you might need to deselect and then select object again to see changes):
 
 ![pic 4d](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04d.jpg)
 
@@ -96,4 +101,4 @@ After that, to paint landscape with spline, you only need to set "Paint Layer ID
 
 ![pic 4f](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04f.jpg)
 
-* You can access the spline inside road from other actors, for path following. Example blueprint is included in demo level.
+* You can access the spline inside road from other actors, to make them follow it. Example blueprint is included in demo level.
