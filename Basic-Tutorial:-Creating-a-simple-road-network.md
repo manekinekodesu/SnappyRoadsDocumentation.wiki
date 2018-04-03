@@ -1,6 +1,6 @@
 ## In this tutorial you will learn:
 * How to Create a New Road
-* How to Add an Intersection to a Road
+* How to Add Intersection to a Road
 * How to Add Connected Roads
 * How to Place Optional Elements Along a Road
 * How to Snap Roads Together
@@ -75,7 +75,7 @@ With all road actors still selected, press "Apply Landscape Spline" button:
 ![pic 8](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_08.jpg)
 
 ### Final Tweaks
-A few more clicks and here is what I came out with.
+A few more clicks and that's what we have here:
 
 ![pic 10b](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_10b.jpg)
 
