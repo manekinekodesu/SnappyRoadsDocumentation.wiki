@@ -4,7 +4,7 @@
 * How to Add Connected Roads
 * How to Place Optional Elements Along a Road
 * How to Snap Roads Together
-* How to modify Landscape
+* How to modify a Landscape
 
 ### Create a New Road
 Navigate to Content/SnappyRoad/Blueprints folder. Drag and Drop SnappyRoad blueprint from the folder to your scene.
