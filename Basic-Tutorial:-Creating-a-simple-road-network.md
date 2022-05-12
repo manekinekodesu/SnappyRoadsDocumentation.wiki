@@ -100,4 +100,6 @@ After that, to paint landscape with spline, you only need to set "Paint Layer ID
 
 ![pic 4f](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04f.jpg)
 
-* You can access the spline inside road from other actors, to make them follow it. Example blueprint is included in demo level.
+* You can access the spline inside road from other actors, cars for example, to make them follow it. Example blueprint is included in demo level.
+
+* You can snap two road endpoints together directly without enabling intersection meshes
