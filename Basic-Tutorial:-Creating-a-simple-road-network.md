@@ -4,6 +4,7 @@
 * How to Add Connected Roads
 * How to Place Optional Elements Along a Road
 * How to Snap Roads Together
+* How to modify Landscape
 
 ### Create a New Road
 Navigate to Content/SnappyRoad/Blueprints folder. Drag and Drop SnappyRoad blueprint from the folder to your scene.
@@ -68,7 +69,8 @@ For the pavements to be flush with landscape we need do set offset to -23 units 
 ![pic 10](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_10.jpg)
 ![pic 7](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_07.jpg)
 
-Now we need to modify landscape so the road is visible again.
+### Modifing The Landscape
+Now we need to modify the Landscape so the road is visible again.
 With all road actors still selected, press "Apply Landscape Spline" button:
 
 ![pic 4b](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04b.jpg)
