@@ -69,7 +69,7 @@ For the pavements to be flush with landscape we need do set offset to -23 units 
 ![pic 10](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_10.jpg)
 ![pic 7](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_07.jpg)
 
-### Modifing The Landscape
+### Modifing a Landscape
 Now we need to modify the Landscape so the road is visible again.
 With all road actors still selected, press "Apply Landscape Spline" button:
 
