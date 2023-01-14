@@ -4,7 +4,7 @@
 * How to Add Connected Roads
 * How to Place Optional Elements Along a Road
 * How to Snap Roads Together
-* How to modify a Landscape
+* How to Modify a Landscape
 
 ### Create a New Road
 Navigate to Content/SnappyRoad/Blueprints folder. Drag and Drop SnappyRoad blueprint from the folder to your scene.
@@ -14,6 +14,8 @@ Navigate to Content/SnappyRoad/Blueprints folder. Drag and Drop SnappyRoad bluep
 Adjust spline as desired.
 
 ![pic 2](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_02.jpg)
+
+You can change the mesh of the road section in DetailsPanel->Spline->SplineMeshes. If you are adding more than one mesh, you can select one of the distribution methods from the Spline->DistibutionMethod dropdown. See the Showcase map on how they can be used.
 
 ### Add an Intersection to a Road
 With the road still selected. Go to "End Mesh" section of the "Details" panel. Click on the "Add End Mesh?"checkbox. Here, you can also change intersection mesh to a different one.
