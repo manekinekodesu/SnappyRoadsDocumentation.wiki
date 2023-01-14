@@ -39,7 +39,6 @@ Lets add street lights to our road. Navigate to the "MeshExtra" category and add
 
 Set mesh and all the properties and tick "MeshExtraEnabled" checkbox.
 
-![pic 5](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_05.jpg)
 ![pic 5b](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_05b.jpg)
 
 ### Duplication
@@ -88,7 +87,7 @@ A few more clicks and that's what we have here:
 
 ![pic 10b](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_10b.jpg)
 
-#### Note On How to Set Landscape Paint Layers (Once Per level)
+#### [Deprecated] Note On How to Set Landscape Paint Layers (Once Per level)
 To assign landscape paint layers, select road actor and hit Ctrl+e
 Navigate to macros section open "SetLandscapeLayerInfo" macro and fill array with your layer info objects, recompile blueprint.
 
