@@ -2,9 +2,9 @@
 * How to Create a New Road
 * How to Add Intersection to a Road
 * How to Add Connected Roads
-* How to Place Optional Elements Along a Road
+* How to Place Extra Elements Along a Road
 * How to Snap Roads Together
-* How to Modify a Landscape
+* How to Deform a Landscape
 
 ### Create a New Road
 Navigate to Content/SnappyRoad/Blueprints folder. Drag and Drop SnappyRoad blueprint from the folder to your scene.
@@ -65,20 +65,25 @@ Click on the "Snap" checkbox. The road now snaps into place:
 
 ![pic 12](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_12.jpg)
 
-### Align to Surface
+### Project to Surface
 This function adjusts height of spline points above landscape so that the road mesh appears to be lying on top.
 Select any road spline and hit Ctrl+shift+a to select all the instances in your scene.
-For the pavements to be flush with landscape we need do set offset to -23 units and click "Align to Surface" checkbox.
+For the pavements to be flush with landscape we need do set ProjectOffset to -23 units and click "ProjectSpline" button.
 
-![pic 10](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_10.jpg)
+![pic 10](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/ProjectSpline.png)
 ![pic 7](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_07.jpg)
 
-### Modifing a Landscape
+### Deforming a Landscape
 Now we need to modify the Landscape so the road is visible again.
-With all road actors still selected, press "Apply Landscape Spline" button:
+With all road actors still selected, take the following steps:
+1. Pick your landscape
+2. Type the name of the landscape layer you want to modify
+3. Select layerinfo to paint with
+4. Adjust other settings as needed (TIP: To get initial values you can check and then uncheck EffectiveWidth:Auto)
+5. Press DeformLandscape button:
 
-![pic 4b](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04b.jpg)
-![pic 8](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_08.jpg)
+![pic 8](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/DeformLandscape.png)
+![pic 8a](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_08.jpg)
 
 ### Final Tweaks
 A few more clicks and that's what we have here:
