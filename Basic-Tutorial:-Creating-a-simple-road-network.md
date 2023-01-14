@@ -17,6 +17,8 @@ Adjust spline as desired.
 
 You can change the mesh of the road section in DetailsPanel->Spline->SplineMeshes. If you are adding more than one mesh, you can select one of the distribution methods from the Spline->DistibutionMethod dropdown. See the Showcase map on how they can be used.
 
+You can also override materials by adding them to the Spline->MaterialOverrides array. For example, to get a clean looking road, try adding 2 array elements and setting them to 1) MI_Asphalt_Dashed_Clean_Simple and 2) MI_Asphalt_Sidewalk_Clean_Simple. TIP: You can find the materials mentioned by entering their name in the search field.
+
 ### Add an Intersection to a Road
 With the road still selected. Go to "End Mesh" section of the "Details" panel. Click on the "Add End Mesh?"checkbox. Here, you can also change intersection mesh to a different one.
 
