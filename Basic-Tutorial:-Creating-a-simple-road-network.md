@@ -34,12 +34,10 @@ Update viewport, if the change is not visible. Now we have two new road segments
 
 ![pic 4a](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04a.jpg)
 
-### Add Optional Elements
-Lets add street lights to our road. Navigate to the "Optional" section and add an array item. 
+### Add Extra Elements
+Lets add street lights to our road. Navigate to the "MeshExtra" category and add an array item. 
 
-![pic 5a](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_05a.jpg)
-
-Set mesh and all the properties and tick "Opt Enabled" checkbox.
+Set mesh and all the properties and tick "MeshExtraEnabled" checkbox.
 
 ![pic 5](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_05.jpg)
 ![pic 5b](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_05b.jpg)
