@@ -24,13 +24,11 @@ You can also override materials by adding them to the Spline->MaterialOverrides 
 ### Add an Intersection to a Road
 With the road still selected. Go to "End Mesh" section of the "Details" panel. Click on the "Add End Mesh?"checkbox. Here, you can also change intersection mesh to a different one.
 
-![pic 2a](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_02a.jpg)
+![pic 4](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/SpawnLinkedRoads.png)
 ![pic 3](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_03.jpg)
 
 ### Add  Connected Roads
-To add new roads to the intersection, navigate to the "Default" group and click once on the "Add Children at End Mesh" button.
-
-![pic 4](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04.jpg)
+To add new roads to the intersection, click the SpawnLinkedRoads button. You can also do the same by clicking the Default->AddLinkedRoadsAtEnd button.
 
 Update viewport, if the change is not visible. Now we have two new road segments, attached to the firs one.
 
