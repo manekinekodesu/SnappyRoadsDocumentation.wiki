@@ -4,7 +4,7 @@
 * How to Add Connected Roads
 * How to Place Extra Elements Along a Road
 * How to Snap Roads Together
-* How to Deform a Landscape
+* How to Deform The Landscape
 
 ### Create a New Road
 Navigate to Content/SnappyRoad/Blueprints folder. Drag and Drop SnappyRoad blueprint from the folder to your scene.
@@ -70,7 +70,7 @@ For the pavements to be flush with landscape we need do set ProjectOffset to -23
 ![pic 10](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/ProjectSpline.png)
 ![pic 7](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_07.jpg)
 
-### Deforming a Landscape
+### Deforming The Landscape
 Now we need to modify the Landscape so the road is visible again.
 With all road actors still selected, take the following steps:
 1. Pick your landscape
