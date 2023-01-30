@@ -74,7 +74,7 @@ For the pavements to be flush with landscape we need do set ProjectOffset to -23
 Now we need to modify the Landscape so the road is visible again.
 With all road actors still selected, take the following steps:
 1. Pick your landscape
-2. Type the name of the landscape layer you want to modify
+2. Type the name of the landscape layer you want to modify(Make sure it's the topmost layer and it's reserved for splines)(TIP: To reserve a layer for splines right click on it's name and choose 'Reserve for Splines' option)
 3. Select layerinfo to paint with
 4. Adjust other settings as needed (TIP: To get initial values you can check and then uncheck EffectiveWidth:Auto)
 5. Press DeformLandscape button:
