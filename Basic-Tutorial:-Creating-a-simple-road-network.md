@@ -8,7 +8,8 @@
 
 ### Performance Tip (for UE v5.1 & v5.2 users)
 
-Due to a bug in Unreal Engine versions 5.1 and 5.2, performance drops significantly. To fix it, follow these steps for the Static Meshes used for road splines:
+Due to a bug in Unreal Engine versions 5.1 and 5.2, performance drops significantly: [https://forums.unrealengine.com/t/moving-or-lengthening-the-spline-in-ue5-1-slows-it-down-excessively-ue5-1-spline-bug/725591](https://forums.unrealengine.com/t/moving-or-lengthening-the-spline-in-ue5-1-slows-it-down-excessively-ue5-1-spline-bug/725591).
+To fix it, follow these steps for the Static Meshes used for road splines:
 1) Open the static mesh editor and go to Collision --> Remove Collision.
 2) Set Collision Complexity to “Use Simple Collision As Complex”.
 3) Edit the roads.
