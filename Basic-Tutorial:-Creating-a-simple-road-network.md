@@ -15,8 +15,6 @@ To fix it, follow these steps for the Static Meshes used for road splines:
 3) Edit the roads.
 4) Reimport the mesh to restore the simple collision.
 
-Note that snapping does not work while collision is disabled.
-
 ### Create a New Road
 Navigate to Content/SnappyRoads/Blueprints folder. Drag and Drop SnappyRoad blueprint from the folder to your scene.
 
