@@ -7,7 +7,7 @@
 * How to Deform The Landscape
 
 ### Performance Tip (UE5.1+):
-To improve performance follow these steps for the Static Meshes used for road splines:
+To improve performance, follow these steps for the Static Meshes used for road splines:
 1) Open the static mesh editor and go to Collision --> Remove Collision.
 2) Set Collision Complexity to “Use Simple Collision As Complex”.
 3) Edit the roads.
