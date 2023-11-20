@@ -52,8 +52,8 @@ Set mesh and all the properties and tick "MeshExtraEnabled" checkbox.
 ![pic 5b](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_05b.jpg)
 
 ### Duplication
-To duplicate road segment hit Ctrl+w
-Press "Detach" button to free new road from any attached spline points.
+To duplicate road segment hit Ctrl + D or Alt drag the Road Actor and
+click on the Snapping->Detach button to free the new road from any connected intersections.
 
 ![pic 4c](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04c.jpg)
 
@@ -73,19 +73,19 @@ Click on the "Snap" checkbox. The road now snaps into place:
 ![pic 12](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_12.jpg)
 
 ### Project to Surface
-This function adjusts height of spline points above landscape so that the road mesh appears to be lying on top.
-Select any road spline and hit Ctrl+shift+a to select all the instances in your scene.
-For the pavements to be flush with landscape we need do set ProjectOffset to -23 units and click "ProjectSpline" button.
+This function adjusts height of the spline points above the landscape so that the road mesh appears to be lying on top.
+Select any road spline and hit Ctrl+Shift+A to select all the Road Actors in your scene if you want to modify all roads at once.
+For the pavements to be flush with the landscape we need do set LandscapeDeforation->ProjectOffset property to -23 units and click on the "ProjectSpline" button.
 
 ![pic 10](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/ProjectSpline.png)
 ![pic 7](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_07.jpg)
 
 ### Deforming The Landscape
 Now we need to modify the Landscape so the road is visible again.
-With all road actors still selected, take the following steps:
-1. Pick your landscape
-2. Type the name of the landscape layer you want to modify(Make sure it's the topmost layer and it's reserved for splines)(TIP: To reserve a layer for splines right click on it's name and choose 'Reserve for Splines' option)
-3. Select layerinfo to paint with
+With all Road Actors still selected, take the following steps:
+1. Pick your Landscape
+2. Type the name of the Landscape layer you want to modify(Make sure it's the topmost Layer and it's reserved for splines)(TIP: To reserve a layer for splines right click on it's name and choose 'Reserve for Splines' option)
+3. Select LayerInfo to paint with
 4. Adjust other settings as needed (TIP: To get initial values you can check and then uncheck EffectiveWidth:Auto)
 5. Press DeformLandscape button:
 
@@ -98,7 +98,7 @@ A few more clicks and that's what we have here:
 ![pic 10b](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_10b.jpg)
 
 #### [Deprecated] Note On How to Set Landscape Paint Layers (Once Per level)
-To assign landscape paint layers, select road actor and hit Ctrl+e
+To assign landscape paint layers, select road actor and hit Ctrl+E
 Navigate to macros section open "SetLandscapeLayerInfo" macro and fill array with your layer info objects, recompile blueprint.
 
 ![pic 13](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_13.jpg)
