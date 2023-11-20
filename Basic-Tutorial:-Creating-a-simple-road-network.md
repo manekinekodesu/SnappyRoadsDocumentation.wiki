@@ -52,7 +52,7 @@ Set mesh and all the properties and tick "MeshExtraEnabled" checkbox.
 ![pic 5b](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_05b.jpg)
 
 ### Duplication
-To duplicate road segment hit Ctrl + D or Alt drag the Road Actor and
+To duplicate road segment hit Ctrl+D or Alt-Drag the Road Actor and
 click on the Snapping->Detach button to free the new road from any connected intersections.
 
 ![pic 4c](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04c.jpg)
