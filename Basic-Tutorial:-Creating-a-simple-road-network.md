@@ -42,6 +42,8 @@ Update viewport, if the change is not visible. Now we have two new road segments
 
 ![pic 4a](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_04a.jpg)
 
+You can also connect 2 intersections with a new road by clicking on the "Pick Actor from scene" button to the left of "Connect To" property and picking another intersection. After, just click on the "Connect" button and a new Road will be created. 
+
 ### Add Extra Elements
 Lets add street lights to our road. Navigate to the "MeshExtra" category and add an array item. 
 
