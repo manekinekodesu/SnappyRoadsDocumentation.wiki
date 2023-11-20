@@ -29,13 +29,14 @@ You can also override materials by adding them to the Spline->MaterialOverrides 
 ![pic 2b](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/MatOverride.png)
 
 ### Add Intersections to The Road
-With the road still selected, click on the Details->SpawnConnectedIntersections button.
-
+With the road still selected, click on the Snapping->SpawnConnectedIntersections button.
+<!--
 ![pic 4](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/SpawnLinkedRoads.png)
+-->
 ![pic 3](https://github.com/manekinekodesu/SnappyRoadsBlueprintTool/blob/master/images/st_03.jpg)
 
 ### Add  Connected Roads
-To add new roads to the intersection, click the SpawnLinkedRoads button. You can also do the same by clicking the Default->AddLinkedRoadsAtEnd button.
+To add new roads to the selected intersection, click on the Connect->SpawnConnectedRoads button.
 
 Update viewport, if the change is not visible. Now we have two new road segments, attached to the firs one.
 
